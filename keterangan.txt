@@ -1,0 +1,10 @@
+
+ADMIN -> -Data Admin
+		 -Data Petugas
+		 -Data Barang
+		 -Data Barang Masuk
+		 -Data Barang Keluar
+
+PETUGAS ->-Data Barang
+		  -Data Barang Masuk
+		  -Data Barang Keluar
